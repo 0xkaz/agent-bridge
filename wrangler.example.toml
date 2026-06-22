@@ -1,0 +1,24 @@
+name = "agent-bridge"
+main = "src/index.ts"
+account_id = "124300268e36bf09488a7764257eb0d2"
+compatibility_date = "2024-12-18"
+compatibility_flags = ["nodejs_compat"]
+
+[dev]
+host = "localhost"
+
+[[routes]]
+pattern = "agent-bridge.0xkaz.com"
+custom_domain = true
+
+[assets]
+directory = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent_bridge"
+database_id = "7cb9201f-f253-4c90-b7a1-58e53b9d0204"
+
+# Set GOOGLE_CLIENT_ID via:
+#   - local dev: .dev.vars
+#   - production: wrangler secret put GOOGLE_CLIENT_ID

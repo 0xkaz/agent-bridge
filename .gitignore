@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.local
+.dev.vars
+
+# Logs
+*.log
+
+# Dependencies and caches
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+target/
+dist/
+build/
+.wrangler/
+
+# OS
+.DS_Store
+
+# Editor / IDE
+.claude/
+.kimi/
+.vscode/
+.idea/
+*.swp
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/

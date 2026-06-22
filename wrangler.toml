@@ -1,0 +1,24 @@
+name = "agent-bridge"
+main = "src/index.ts"
+account_id = "<YOUR_CLOUDFLARE_ACCOUNT_ID>"
+compatibility_date = "2024-12-18"
+compatibility_flags = ["nodejs_compat"]
+
+[dev]
+host = "localhost"
+
+[[routes]]
+pattern = "<YOUR_CUSTOM_DOMAIN>"
+custom_domain = true
+
+[assets]
+directory = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent_bridge"
+database_id = "<YOUR_D1_DATABASE_ID>"
+
+# Set GOOGLE_CLIENT_ID via:
+#   - local dev: .dev.vars
+#   - production: wrangler secret put GOOGLE_CLIENT_ID
