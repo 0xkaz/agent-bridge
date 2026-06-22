@@ -2,7 +2,6 @@
 
 A fast, simple Kanban board where humans and AI agents collaborate on tasks. AgentBridge runs on Cloudflare Workers and speaks the Model Context Protocol (MCP), so Claude, Cursor, Codex, and your team can work from the same source of truth.
 
-Source code: [0xkaz/agent-bridge](https://github.com/0xkaz/agent-bridge)  
 Live demo: https://agent-bridge.0xkaz.com/
 
 ## Features

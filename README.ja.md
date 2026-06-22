@@ -2,7 +2,6 @@
 
 人間と AI エージェントがタスクで協働できる、シンプルで高速な Kanban ボードです。Cloudflare Workers 上で動作し、Model Context Protocol（MCP）に対応しているため、Claude / Cursor / Codex とチームが同じ情報源から作業できます。
 
-ソースコード: [0xkaz/agent-bridge](https://github.com/0xkaz/agent-bridge)  
 ライブデモ: https://agent-bridge.0xkaz.com/
 
 ## 機能
